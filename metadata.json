@@ -1,0 +1,8 @@
+{
+  "name": "SaleOS Pro - Modern POS System",
+  "description": "A comprehensive cloud-based Point of Sale system featuring inventory management, real-time analytics, and customer relationship management with a conversational AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
